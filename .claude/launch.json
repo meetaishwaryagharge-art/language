@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["C:/Users/SOURAV/AppData/Local/Temp/claude/s/628764605309/scratchpad/tools/serve.js", "C:/Users/SOURAV/Downloads/linguaphile-site-updated/linguaphile-site", "8765"],
+      "port": 8765
+    }
+  ]
+}
